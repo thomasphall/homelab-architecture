@@ -1,0 +1,6 @@
+{
+  "Inference": [["hub","gpu"],["hub"]],
+  "Photo archive": [["hub","storage"]],
+  "Media processing": [["hub","gpu","storage"]],
+  "Scheduled backup": [["hub","storage","backup"]]
+}
