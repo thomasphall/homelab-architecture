@@ -19,6 +19,6 @@ python3 simulate.py gpu
 
 ![Example run](example.png)
 
-[Field guide](https://blog.thall.site/posts/home-lab-overview/) · [Thomas Hall](https://github.com/thomasphall)
+[Field guide](https://thomasphall.github.io/posts/home-lab-overview/) · [Thomas Hall](https://github.com/thomasphall)
 
 Personal project. Linked articles and excerpts by Thomas Hall are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
